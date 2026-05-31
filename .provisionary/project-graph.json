@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-05-31T06:58:45.914Z",
+  "files": [
+    {
+      "path": "/home/project/.provisionary/project-graph.json",
+      "kind": "source_or_asset",
+      "language": "unknown",
+      "size_bytes": 1457
+    },
+    {
+      "path": "/home/project/.provisionary/security-manifest.json",
+      "kind": "source_or_asset",
+      "language": "unknown",
+      "size_bytes": 7859
+    },
+    {
+      "path": "/home/project/.provisionary/security-report.md",
+      "kind": "source_or_asset",
+      "language": "unknown",
+      "size_bytes": 2837
+    },
+    {
+      "path": "/home/project/.provisionary/system-security-plan.md",
+      "kind": "source_or_asset",
+      "language": "unknown",
+      "size_bytes": 2888
+    },
+    {
+      "path": "/home/project/index.html",
+      "kind": "source_or_asset",
+      "language": "unknown",
+      "size_bytes": 579
+    },
+    {
+      "path": "/home/project/package.json",
+      "kind": "package_manifest",
+      "language": "unknown",
+      "size_bytes": 145
+    },
+    {
+      "path": "/home/project/README.md",
+      "kind": "source_or_asset",
+      "language": "unknown",
+      "size_bytes": 25
+    }
+  ],
+  "runtimes": [
+    {
+      "service_path": "/home/project",
+      "language": "node",
+      "framework": "vite",
+      "evidence": [
+        {
+          "type": "file_reference",
+          "file": "/home/project/package.json"
+        }
+      ]
+    }
+  ],
+  "package_files": [
+    {
+      "path": "/home/project/package.json",
+      "ecosystem": "npm",
+      "evidence": [
+        {
+          "type": "file_reference",
+          "file": "/home/project/package.json"
+        }
+      ]
+    }
+  ],
+  "dockerfiles": [],
+  "iac_files": [],
+  "environment_variables": [],
+  "api_endpoints": [],
+  "frontend_routes": [],
+  "cloud_usages": [],
+  "auth_usages": [],
+  "database_usages": [],
+  "file_upload_handlers": [],
+  "outbound_http_clients": [],
+  "logging_usages": [],
+  "test_files": [],
+  "scripts": [
+    {
+      "name": "dev",
+      "command": "vite",
+      "file": "/home/project/package.json"
+    }
+  ],
+  "health_check_endpoints": []
+}

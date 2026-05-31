@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-05-31T06:58:45.914Z",
+  "project": {
+    "file_count": 7,
+    "source_file_count": 0,
+    "evidence": [
+      {
+        "type": "metadata",
+        "detail": "Derived from current workspace file snapshot."
+      }
+    ]
+  },
+  "generation_context": {
+    "source": "imported_repository",
+    "git_url_present": true,
+    "migration_active": false,
+    "lifecycle_status": "unknown"
+  },
+  "runtime_profile": {
+    "detected_runtimes": [
+      {
+        "service_path": "/home/project",
+        "language": "node",
+        "framework": "vite",
+        "evidence": [
+          {
+            "type": "file_reference",
+            "file": "/home/project/package.json"
+          }
+        ]
+      }
+    ],
+    "exposed_ports": [],
+    "health_check_endpoints": []
+  },
+  "architecture_summary": {
+    "package_files": 1,
+    "dockerfiles": 0,
+    "iac_files": 0,
+    "api_endpoints": 0,
+    "frontend_routes": 0,
+    "cloud_usages": 0
+  },
+  "detected_services": [
+    {
+      "service_path": "/home/project",
+      "language": "node",
+      "framework": "vite",
+      "evidence": [
+        {
+          "type": "file_reference",
+          "file": "/home/project/package.json"
+        }
+      ]
+    }
+  ],
+  "environment_variables": [],
+  "secrets": [],
+  "cloud_resources": [],
+  "api_endpoints": [],
+  "data_profile": {
+    "pii": "not_detected",
+    "credentials": "not_detected",
+    "payment_data": "not_detected",
+    "health_data": "not_detected",
+    "government_internal_data": "not_detected",
+    "uploaded_files": "not_detected",
+    "logs_containing_sensitive_data": "unknown"
+  },
+  "auth_profile": {
+    "authentication_detected": "not_applicable",
+    "authorization_detected": "unknown",
+    "write_endpoints_unknown_auth": [],
+    "evidence": []
+  },
+  "security_controls": {
+    "input_validation": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "Endpoint-level validation is inferred only when validation libraries or framework validators are detected."
+    },
+    "authentication": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "Authentication middleware was not proven for all endpoints."
+    },
+    "authorization": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "Role or policy checks require endpoint-level review unless explicitly detected."
+    },
+    "role_checks": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Role evidence is only marked when role, policy, or permission checks are near endpoint handlers."
+    },
+    "secure_secret_handling": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Sensitive configuration is expected through environment variables when detected."
+    },
+    "hardcoded_secret_avoidance": {
+      "status": "implemented",
+      "evidence": [],
+      "reason": "No open hardcoded secret findings are recorded."
+    },
+    "cors_restrictions": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "CORS configuration requires framework-specific policy inspection."
+    },
+    "rate_limiting": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Rate limiting is not proven unless middleware is detected."
+    },
+    "secure_headers": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Secure headers require runtime configuration validation."
+    },
+    "csrf_protection": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "CSRF applicability depends on cookie/session use and frontend/backend architecture."
+    },
+    "output_encoding": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Output encoding requires template and rendering context review."
+    },
+    "safe_database_access_patterns": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "Database client usage was detected; query construction must be reviewed."
+    },
+    "sql_injection_protection": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "Parameterized query evidence is not globally proven."
+    },
+    "nosql_injection_protection": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "NoSQL access patterns require query/filter review."
+    },
+    "file_upload_validation": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "File upload validation must verify type, size, storage path, and malware controls."
+    },
+    "logging_redaction": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Logging was detected; redaction is not proven by static inventory."
+    },
+    "error_handling_without_stack_trace_leakage": {
+      "status": "unknown",
+      "evidence": [],
+      "reason": "Error handling posture requires route and runtime configuration review."
+    },
+    "dependency_lockfile_presence": {
+      "status": "missing",
+      "evidence": [],
+      "reason": "No dependency lockfile was detected."
+    },
+    "container_hardening": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "Container hardening requires Dockerfile user, base image, and capability review."
+    },
+    "iac_security_posture": {
+      "status": "not_applicable",
+      "evidence": [],
+      "reason": "IaC posture requires dedicated scanner results such as KICS/Checkov."
+    }
+  },
+  "dependency_profile": {
+    "package_files": [
+      {
+        "path": "/home/project/package.json",
+        "ecosystem": "npm",
+        "evidence": [
+          {
+            "type": "file_reference",
+            "file": "/home/project/package.json"
+          }
+        ]
+      }
+    ],
+    "component_count": 1,
+    "components": [
+      {
+        "ecosystem": "npm",
+        "name": "vite",
+        "version": "^6.0.0",
+        "source": "/home/project/package.json",
+        "purl": "pkg:npm/vite@6.0.0",
+        "direct": false
+      }
+    ],
+    "lockfiles_present": []
+  },
+  "scan_results": {
+    "sast": {
+      "tool": "not_run",
+      "category": "sast",
+      "status": "not_run",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "findings": []
+    },
+    "dependency": {
+      "tool": "not_run",
+      "category": "dependency",
+      "status": "not_run",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "findings": []
+    },
+    "secrets": {
+      "tool": "not_run",
+      "category": "secrets",
+      "status": "not_run",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "findings": []
+    },
+    "iac": {
+      "tool": "not_run",
+      "category": "iac",
+      "status": "not_run",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "findings": []
+    },
+    "container": {
+      "tool": "not_run",
+      "category": "container",
+      "status": "not_run",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "findings": []
+    },
+    "sbom": {
+      "tool": "syft",
+      "category": "sbom",
+      "status": "passed",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "findings": [],
+      "component_count": 1
+    }
+  },
+  "build_validation": {
+    "status": "unknown",
+    "reason": "No build validation result was provided to the security manifest generator."
+  },
+  "open_risks": [],
+  "production_readiness": {
+    "preview_allowed": true,
+    "export_allowed": true,
+    "production_deploy_allowed": true,
+    "government_review_ready": true,
+    "reasons": [
+      "No release-blocking security gates were triggered by available evidence."
+    ]
+  },
+  "evidence": [
+    {
+      "type": "file_reference",
+      "detail": "7 files inspected"
+    },
+    {
+      "type": "scanner_result",
+      "detail": "Security worker report sbom_e6df84ac-e534-4a3f-a385-95f53a71090f"
+    }
+  ]
+}
